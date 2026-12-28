@@ -71,8 +71,11 @@ This tutorial outlines the post-install configuration of the open-source help de
 <p>C - Create Sev-C (Least Priority) with 8 hour response time on a regular business schedule.</p><br>
 <img width="717" height="287" alt="Sev-C" src="https://github.com/user-attachments/assets/b351c48a-6d1c-4701-93a2-91deff1ce727" /><br><br>
 
-<h3>Step 9: </h3>
+<h3>Step 9: Configure 5 Help Topics by going to Admin Panel -> Manage -> Help Topics.</h3><br>
+<p>A - Create each Help Topic under Parent Topic - Report a Problem: Business Critical Outage, Personal Computer Issues, and Password Reset.</p><br>
+<p>B - Create each help Topic under Parent Topic - General Inquiries: Equipment Request and Other.</p><br>
 
+<h2>This concludes Post osTicket Install Configurations.</h2>
 
 
 
