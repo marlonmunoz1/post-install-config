@@ -28,6 +28,10 @@ This tutorial outlines the post-install configuration of the open-source help de
 
 <h2>Configuration Steps</h2>
 
+<p>Step 1: Connect to Windows Virtual Machine on Azure using Remote Desktop Connection.</p><br>
+
+<p>Step 2: Navigate to http://localhost/osTicket/scp/login.php</p>
+
 <p>
 <img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 </p>
