@@ -30,7 +30,7 @@ This tutorial outlines the post-install configuration of the open-source help de
 
 <h3>Step 1: Connect to Windows Virtual Machine on Azure using Remote Desktop Connection.</h3><br>
 
-<p>A - Navigate to <a href="http://localhost/osTicket/scp/login.php">osTicket Admin Login Page.</a></p><br>
+<p>A - After logging into Windows Virtual Machine, navigate to <a href="http://localhost/osTicket/scp/login.php">osTicket Admin Login Page.</a></p><br>
 
 <h3>Step 2: For Configuring roles, create a new role by going to Admin Panel -> Agents -> Roles -> Create a new role.</h3><br>
 
@@ -74,8 +74,10 @@ This tutorial outlines the post-install configuration of the open-source help de
 <h3>Step 9: Configure 5 Help Topics by going to Admin Panel -> Manage -> Help Topics.</h3><br>
 <p>A - Create each Help Topic under Parent Topic - Report a Problem: Business Critical Outage, Personal Computer Issues, and Password Reset.</p><br>
 <p>B - Create each help Topic under Parent Topic - General Inquiries: Equipment Request and Other.</p><br>
+<img width="669" height="514" alt="Help Topics Summary" src="https://github.com/user-attachments/assets/9117e1e9-6bc5-4527-8804-ab940e15c679" /><br><br>
 
-<h2>This concludes Post osTicket Install Configurations.</h2>
+
+<h2>This concludes osTicket Post Install Configurations.</h2>
 
 
 
